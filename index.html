@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the Movie DataBase</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <a href="./index.html"><h1>the Movie DataBase</h1></a>
+    </header>
+
+    <nav>
+      <button id="top-rated-btn">Top Rated</button>
+      <button id="popular-btn">Popular</button>
+
+      <form id="search-form">
+        <input type="text" id="search-input" placeholder="a film or person of your choice?" autocomplete="off">
+        <button type="submit" id="search-btn">Search</button>
+      </form>
+    </nav>
+
+    <main>
+      <div id="results-container">
+        <div id="movie-column" class="column">
+          <h2 class="hidden">Movies</h2>
+          <div class="rows"></div>
+        </div>
+        <div id="people-column" class="column">
+          <h2 class="hidden">People</h2>
+          <div class="rows"></div>
+        </div>
+      </div>
+
+      <div id="error-message" class="hidden"></div>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
